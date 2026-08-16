@@ -1,0 +1,7 @@
+{
+  "name": "dsh-session-review",
+  "version": "0.1.0",
+  "description": "DSH web plugin: a strip above the composer showing the files modified in the current session (collapsed by default, click to expand), with a Review button that opens a per-session change review panel in the better-sidebar (exact before/after hunks from the session's own edit/write tool results, no git required).",
+  "type": "module",
+  "license": "MIT"
+}
