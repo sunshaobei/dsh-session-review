@@ -1,0 +1,13 @@
+# dsh-session-review bundle patch.
+#
+# Installing through the official CLI —
+#
+#   dsh plugin --profile web add /path/to/dsh-session-review
+#
+# — reconciles `dsh.profile.bundles`, sees this declaration, and appends
+# `dsh-session-review` to the bundle stack; this patch inserts the host half's
+# loader row. Keep the id stable: the client bundle id and the profile row
+# id must stay in sync for HMR bookkeeping.
+- insert:
+    - id: session-review
+      name: 'dsh-session-review'
