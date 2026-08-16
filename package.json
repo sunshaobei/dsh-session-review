@@ -2,6 +2,23 @@
   "name": "dsh-session-review",
   "version": "0.1.0",
   "description": "DSH web plugin: a strip above the composer showing the files modified in the current session (collapsed by default, click to expand), with a Review button that opens a per-session change review panel in the better-sidebar (exact before/after hunks from the session's own edit/write tool results, no git required).",
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "plugin",
+    "review",
+    "diff",
+    "session",
+    "composer"
+  ],
   "type": "module",
-  "license": "MIT"
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sunshaobei/dsh-session-review.git"
+  },
+  "bugs": {
+    "url": "https://github.com/sunshaobei/dsh-session-review/issues"
+  },
+  "homepage": "https://github.com/sunshaobei/dsh-session-review#readme"
 }
